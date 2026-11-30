@@ -1,4 +1,4 @@
-# Getty Weekly Funnel — 2026-11-23
+# Getty Weekly Funnel — 2026-11-30
 
 ## A) Campaigns
 
@@ -41,5 +41,5 @@
 | August 2026 | 9 | $268,250 | $45,000 | 17% | DKLV730 $109K · DK157 $45K · May-CSC $40K |
 | September 2026 | 14 | $269,300 | $18,000 | 7% | Sept24-CSC $65K · GCLV13 $50K · June-CT $32K |
 | October 2026 | 12 | $1,275,500 | $360,000 | 28% | Ple-6 $500K · txt41 $220K · DK147 $100K |
-| November 2026 | 12 | $582,500 | $0 | 0% | Jan-CSC $200K · July-CT $150K · KIP033 $65K |
-| **TOTAL** | **76** | **$3,724,963** | **$667,780** | **18%** | — |
+| November 2026 | 16 | $845,000 | $0 | 0% | Jan-CHTD $225K · Jan-CSC $200K · July-CT $150K |
+| **TOTAL** | **80** | **$3,987,463** | **$667,780** | **17%** | — |
